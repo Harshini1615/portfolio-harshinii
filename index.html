@@ -6,113 +6,90 @@
 <title>Sri Harshini Botcha — Data Science</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="description" content="Sri Harshini Botcha’s data science portfolio. Explore APSRTC demand forecasts, Netflix catalogue analysis, social media sentiment and incident recovery.">
+<meta name="theme-color" content="#0a0e16">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&amp;family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
 </head>
 <body>
+<a href="#projects" class="skip">Skip to projects</a>
 <div class="bg-grid"></div>
-
 <header class="top">
-  <div class="navrow">
-    <div class="brand">Harshini<span class="dot">.</span>botcha</div>
-    <a class="mobile-work" href="#projects">Projects ↓</a>
-    <nav>
+  <div class="navrow wrap">
+    <a class="brand" href="#about"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34" width="34" height="34" aria-hidden="true"><g fill="#49e0c4" transform="skewX(-12)"><rect x="6" y="19" width="6" height="12" rx="2"/><rect x="15" y="11" width="6" height="20" rx="2"/><rect x="24" y="4" width="6" height="27" rx="2"/></g><path fill="#ffcb60" d="M7 1Q8 6 13 7Q8 8 7 13Q6 8 1 7Q6 6 7 1Z"/></svg><span>Harshini<span class="dot">.</span>botcha</span></a>
+    <button hidden class="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+    <nav id="navigation" aria-label="Main">
       <a href="#about">About</a>
+      <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
       <a href="#certifications">Certifications</a>
-      <a href="#contact">Contact</a>
+      <a href="#contact" class="contact">Contact <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
     </nav>
   </div>
 </header>
 
 <main class="wrap">
-
-  <section class="hero" id="about" style="border-top:none;">
-    <div class="kicker">Data Science · Analytics · Python</div>
-    <h1>I turn raw data into dashboards people actually understand.</h1>
-    <p class="lede">Sri Harshini Botcha — B.Tech Data Science student at GITAM University, building analysis pipelines and Power BI dashboards from messy real-world data.</p>
+  <section class="hero" id="about" aria-label="About me">
+    <div class="intro">
+      <div class="greeting">Hey, I’m
+        <svg aria-hidden="true" viewBox="0 0 65 30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17C20 1 45 8 32 17C22 24 23 -6 60 24M50 23l10 2v-9"/></svg>
+      </div>
+      <h1>Sri Harshini<br><span>Botcha.<svg class="rays" aria-hidden="true" viewBox="0 0 47 46" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"><path d="M5 20 11 4M17 28l20-16M23 40l16-1"/></svg></span></h1>
+      <p class="lede">I study <strong>Data Science</strong> at GITAM in Visakhapatnam. I turn raw data into dashboards people actually understand.</p>
+      <div class="cta-row">
+        <a class="btn" href="#projects">View projects <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg></a>
+        <a class="social" href="https://github.com/Harshini1615" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.06-.72.08-.71.08-.71 1.17.09 1.78 1.2 1.78 1.2 1.04 1.77 2.72 1.26 3.38.96.1-.75.4-1.26.74-1.56-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.2-3.12-.12-.3-.52-1.48.12-3.08 0 0 .98-.31 3.2 1.19 1.86-.51 3.84-.51 5.8 0 2.22-1.5 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.08.75.82 1.2 1.85 1.2 3.12 0 4.45-2.72 5.43-5.3 5.72.42.36.79 1.06.79 2.14v3.21c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a>
+        <a class="social" href="https://linkedin.com/in/sriharshini-botcha-9a949b293" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2ZM4 9h3.3v11H4ZM5.65 3.9a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 1 0 0-3.8ZM9.6 9h3.2v1.5Q14 8.7 16.3 8.7q4 0 4 4.8V20H17v-6q0-2.4-1.9-2.4-2.1 0-2.1 2.5V20H9.6Z"/></svg></a>
+        <a class="social" href="mailto:harshiniumabotcha@gmail.com" aria-label="Email me" title="Email me"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5H20Q22 4.5 22 6.5V17.5Q22 19.5 20 19.5H4Q2 19.5 2 17.5V6.5Q2 4.5 4 4.5ZM2 6l10 7L22 6"/></svg></a>
+      </div>
+    </div>
+    <div class="illustration" aria-hidden="true">
+      <img src="assets/analyst.webp" alt="" width="1040" height="832" fetchpriority="high">
+    </div>
     <div class="stat-row">
-      <div class="stat"><b>7.94</b><span>CGPA / 10</span></div>
-      <a class="stat work-shortcut" href="#projects"><b>4</b><span>Featured projects <span aria-hidden="true">↓</span></span></a>
-      <div class="stat"><b>4 mo</b><span>Data Analytics internship</span></div>
-      <div class="stat"><b>7</b><span>certifications completed</span></div>
-    </div>
-    <div class="cta-row">
-      <a class="btn primary" href="mailto:harshiniumabotcha@gmail.com">Email me</a>
-      <a class="btn ghost" href="https://github.com/Harshini1615" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn ghost" href="https://linkedin.com/in/sriharshini-botcha-9a949b293" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-  </section>
-
-  <section id="skills">
-    <div class="sec-head">
-      <h2>What I work with</h2>
-      <p>Core tools across the data workflow — from cleaning raw tables to shipping a dashboard someone else can read.</p>
-    </div>
-    <div class="skill-block">
-      <h4>Programming</h4>
-      <div class="skill-list">
-        <span class="pill">Python</span><span class="pill">SQL</span><span class="pill">OOP</span><span class="pill">DSA</span>
-      </div>
-    </div>
-    <div class="skill-block">
-      <h4>Data Science</h4>
-      <div class="skill-list">
-        <span class="pill">Pandas</span><span class="pill">NumPy</span><span class="pill">Matplotlib</span><span class="pill">Seaborn</span>
-        <span class="pill">EDA</span><span class="pill">Data Cleaning</span><span class="pill">Data Preprocessing</span>
-      </div>
-    </div>
-    <div class="skill-block">
-      <h4>Analytics &amp; Reporting</h4>
-      <div class="skill-list">
-        <span class="pill">Power BI</span><span class="pill">Tableau</span><span class="pill">Excel</span>
-        <span class="pill">Dashboard Development</span><span class="pill">KPI Analysis</span>
-      </div>
-    </div>
-    <div class="skill-block">
-      <h4>Statistics &amp; Databases</h4>
-      <div class="skill-list">
-        <span class="pill">Descriptive Statistics</span><span class="pill">Correlation Analysis</span>
-        <span class="pill">MySQL</span><span class="pill">SQLite</span><span class="pill">DBMS</span>
-      </div>
-    </div>
-    <div class="skill-block">
-      <h4>Tools</h4>
-      <div class="skill-list">
-        <span class="pill">Jupyter</span><span class="pill">Google Colab</span><span class="pill">VS Code</span>
-        <span class="pill">Git</span><span class="pill">GitHub</span>
-      </div>
-    </div>
-  </section>
-
-  <section id="experience">
-    <div class="sec-head">
-      <h2>Experience</h2>
-      <p>Hands-on time turning collected data into something decision-makers could use.</p>
-    </div>
-    <div class="timeline-item">
-      <div class="when">Dec 2025 – Mar 2026</div>
-      <h3>Data Analytics Intern, UpToSkills</h3>
-      <ul>
-        <li>Collected and organized structured data in Excel from colleges, hackathons, and technical events.</li>
-        <li>Cleaned and prepared datasets for analysis, reporting, and dashboard development.</li>
-        <li>Built interactive Power BI dashboards to present key metrics and insights.</li>
-        <li>Prepared and delivered a final presentation summarizing findings.</li>
-      </ul>
+      <a class="stat" href="#projects"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7l10-5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><span><b>4</b>Featured projects</span></a>
+      <a class="stat" href="#experience"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7V4Q9 3 10 3H14Q15 3 15 4V7M4 7H20Q22 7 22 9V18Q22 20 20 20H4Q2 20 2 18V9Q2 7 4 7ZM2 11Q12 16 22 11M12 12v3"/></svg><span><b>4 months</b>Analytics internship</span></a>
+      <a class="stat" href="#certifications"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9a7 7 0 1 1-14 0 7 7 0 1 1 14 0ZM8 15l-1 7 5-3 5 3-1-7"/></svg><span><b>7</b>Certifications</span></a>
+      <a class="stat" href="#education"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 9 12 4l10.5 5L12 14 1.5 9ZM5 11v6Q12 22 19 17v-6M22.5 9v7"/></svg><span><b>7.94<small> / 10</small></b>CGPA</span></a>
     </div>
   </section>
 
   <section id="projects">
     <div class="sec-head">
-      <h2>Projects</h2>
-      <p>Three interactive dashboards and an incident recovery simulator.</p>
+      <h2>Featured <span>projects<svg class="sweep" aria-hidden="true" viewBox="0 0 235 16" preserveAspectRatio="none"><path d="M2 13Q89 -3 233 5Q123 3 25 15Q15 16 2 13Z" fill="currentColor"/></svg></span></h2>
+      <a class="more" href="https://github.com/Harshini1615?tab=repositories" target="_blank" rel="noopener">All on GitHub <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
     </div>
     <div class="grid-2">
       <article class="card">
-        <h3><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M3 18l5-6 4 3 8-10M14 5h6v6"/></svg>Rideline</h3>
-        <p class="project-type">Bus demand forecasting</p>
+        <div class="card-head">
+          <div><h3><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M3 18l5-6 4 3 8-10M14 5h6v6"/></svg>Rideline</h3>
+        <p class="project-type">Bus demand forecasting</p></div>
+          <svg class="spark" viewBox="0 0 162 72" aria-label="Simulated Vizag to Parvathipuram forecast, 18–31 Dec 2026. Peak of 6,988 rides on 27 Dec." role="img">
+            <title>Simulated Vizag to Parvathipuram forecast, 18–31 Dec 2026. Peak of 6,988 rides on 27 Dec.</title>
+            <defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="currentColor" stop-opacity=".32"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs>
+            <path d="M5 14H157 M5 38H157 M5 62H157" stroke="currentColor" stroke-opacity=".14" stroke-dasharray="3 5"/>
+            <path fill="url(#fade)" d="M5.0,32.4 L16.7,39.2 L28.4,36.3 L40.1,47.0 L51.8,56.8 L63.5,40.9 L75.2,34.5 L86.9,12.8 L98.6,22.1 L110.3,11.4 L122.0,21.6 L133.7,43.2 L145.4,38.7 L157.1,39.1V70H5Z"/>
+            <path d="M5.0,32.4 L16.7,39.2 L28.4,36.3 L40.1,47.0 L51.8,56.8 L63.5,40.9 L75.2,34.5 L86.9,12.8 L98.6,22.1 L110.3,11.4 L122.0,21.6 L133.7,43.2 L145.4,38.7 L157.1,39.1" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"/>
+            <circle cx="5.0" cy="32.4" r="1.7" fill="currentColor"><title>18 Dec · 6,024 simulated rides</title></circle>
+            <circle cx="16.7" cy="39.2" r="1.7" fill="currentColor"><title>19 Dec · 5,711 simulated rides</title></circle>
+            <circle cx="28.4" cy="36.3" r="1.7" fill="currentColor"><title>20 Dec · 5,843 simulated rides</title></circle>
+            <circle cx="40.1" cy="47.0" r="1.7" fill="currentColor"><title>21 Dec · 5,350 simulated rides</title></circle>
+            <circle cx="51.8" cy="56.8" r="1.7" fill="currentColor"><title>22 Dec · 4,902 simulated rides</title></circle>
+            <circle cx="63.5" cy="40.9" r="1.7" fill="currentColor"><title>23 Dec · 5,632 simulated rides</title></circle>
+            <circle cx="75.2" cy="34.5" r="1.7" fill="currentColor"><title>24 Dec · 5,925 simulated rides</title></circle>
+            <circle cx="86.9" cy="12.8" r="1.7" fill="currentColor"><title>25 Dec · 6,925 simulated rides</title></circle>
+            <circle cx="98.6" cy="22.1" r="1.7" fill="currentColor"><title>26 Dec · 6,497 simulated rides</title></circle>
+            <circle cx="110.3" cy="11.4" r="3.4" fill="currentColor"><title>27 Dec · 6,988 simulated rides</title></circle>
+            <circle cx="122.0" cy="21.6" r="1.7" fill="currentColor"><title>28 Dec · 6,522 simulated rides</title></circle>
+            <circle cx="133.7" cy="43.2" r="1.7" fill="currentColor"><title>29 Dec · 5,527 simulated rides</title></circle>
+            <circle cx="145.4" cy="38.7" r="1.7" fill="currentColor"><title>30 Dec · 5,735 simulated rides</title></circle>
+            <circle cx="157.1" cy="39.1" r="1.7" fill="currentColor"><title>31 Dec · 5,716 simulated rides</title></circle>
+            <circle cx="110.3" cy="11.4" r="7" fill="none" stroke="currentColor" stroke-opacity=".5"/>
+          </svg>
+        </div>
         <p>I used APSRTC schedules and simulated passenger counts to forecast demand 14 days ahead on eight routes, including Vizag to Parvathipuram.</p>
         <div class="tags"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Time series</span></div>
         <details>
@@ -128,8 +105,21 @@
         </div>
       </article>
       <article class="card">
-        <h3><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M3 4h18v16H3zM7 4v16M17 4v16M3 9h4M17 9h4M3 15h4M17 15h4"/></svg>StreamScope</h3>
-        <p class="project-type">Netflix catalogue analysis</p>
+        <div class="card-head">
+          <div><h3><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M3 4h18v16H3zM7 4v16M17 4v16M3 9h4M17 9h4M3 15h4M17 15h4"/></svg>StreamScope</h3>
+        <p class="project-type">Netflix catalogue analysis</p></div>
+          <svg class="spark" viewBox="0 0 162 72" aria-label="Netflix titles added by year, 2015 through September 2021. Peak of 2,016 titles in 2019." role="img">
+            <title>Netflix titles added by year, 2015 through September 2021. Peak of 2,016 titles in 2019.</title>
+            <rect x="8" y="62.7" width="14" height="2.3" rx="2.5" fill="currentColor" opacity="0.55"><title>2015 · 82 titles added</title></rect>
+            <rect x="30" y="53.1" width="14" height="11.9" rx="2.5" fill="currentColor" opacity="0.68"><title>2016 · 429 titles added</title></rect>
+            <rect x="52" y="32.0" width="14" height="33.0" rx="2.5" fill="currentColor" opacity="0.8"><title>2017 · 1,188 titles added</title></rect>
+            <rect x="74" y="19.2" width="14" height="45.8" rx="2.5" fill="currentColor" opacity="0.95"><title>2018 · 1,649 titles added</title></rect>
+            <rect x="96" y="9.0" width="14" height="56.0" rx="2.5" fill="currentColor" opacity="1"><title>2019 · 2,016 titles added</title></rect>
+            <rect x="118" y="12.8" width="14" height="52.2" rx="2.5" fill="currentColor" opacity="0.85"><title>2020 · 1,879 titles added</title></rect>
+            <rect x="140" y="23.4" width="14" height="41.6" rx="2.5" fill="currentColor" opacity="0.7"><title>2021 · 1,498 titles added</title></rect>
+            <path d="M4 66H158" stroke="currentColor" opacity=".4"/>
+          </svg>
+        </div>
         <p>I analysed 8,807 Netflix titles to see how the mix of movies and TV shows varies by country, with a closer look at India.</p>
         <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Power BI</span></div>
         <details>
@@ -145,8 +135,22 @@
         </div>
       </article>
       <article class="card">
-        <h3><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg>PulseIQ</h3>
-        <p class="project-type">Social media sentiment</p>
+        <div class="card-head">
+          <div><h3><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg>PulseIQ</h3>
+        <p class="project-type">Social media sentiment</p></div>
+          <svg class="spark" viewBox="0 0 162 72" aria-label="VADER scores for all tweets. 52.1% positive, 27.3% neutral and 20.6% negative." role="img">
+            <title>VADER scores for all tweets. 52.1% positive, 27.3% neutral and 20.6% negative.</title>
+            <circle pathLength="100" cx="123" cy="36" r="27" opacity="1" fill="none" stroke="currentColor" stroke-width="11" stroke-dasharray="51.18 48.82" stroke-dashoffset="0.00" transform="rotate(-90 123 36)"><title>Positive · 52.1%</title></circle>
+            <circle fill="currentColor" cx="32" cy="18" r="3"/>
+            <rect x="41" y="15" width="41.66" height="6" rx="3" fill="currentColor"/>
+            <circle pathLength="100" cx="123" cy="36" r="27" opacity="1" fill="none" stroke="#6975b6" stroke-width="11" stroke-dasharray="26.39 73.61" stroke-dashoffset="-52.08" transform="rotate(-90 123 36)"><title>Neutral · 27.3%</title></circle>
+            <circle fill="#6975b6" cx="32" cy="36" r="3"/>
+            <rect x="41" y="33" width="21.83" height="6" rx="3" fill="#6975b6"/>
+            <circle pathLength="100" cx="123" cy="36" r="27" opacity="1" fill="none" stroke="#444863" stroke-width="11" stroke-dasharray="19.73 80.27" stroke-dashoffset="-79.37" transform="rotate(-90 123 36)"><title>Negative · 20.6%</title></circle>
+            <circle fill="#444863" cx="32" cy="54" r="3"/>
+            <rect x="41" y="51" width="16.50" height="6" rx="3" fill="#444863"/>
+          </svg>
+        </div>
         <p>I scored 31,962 historical tweets with VADER and checked how repeated posts affected sentiment. A separate live view analyses public Bluesky posts.</p>
         <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">VADER</span><span class="tag">Power BI</span></div>
         <details>
@@ -162,8 +166,21 @@
         </div>
       </article>
       <article class="card">
-        <h3><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M12 8v5m0 3v.2M5 20h14q3 0 1.5-3L13.5 4q-1.5-3-3 0l-7 13Q2 20 5 20z"/></svg>Relay</h3>
-        <p class="project-type">Incident recovery simulator</p>
+        <div class="card-head">
+          <div><h3><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M12 8v5m0 3v.2M5 20h14q3 0 1.5-3L13.5 4q-1.5-3-3 0l-7 13Q2 20 5 20z"/></svg>Relay</h3>
+        <p class="project-type">Incident recovery simulator</p></div>
+          <svg class="spark" viewBox="0 0 162 72" aria-label="Two service issues in the scenario. One resolved, one still open." role="img">
+            <title>Two service issues in the scenario. One resolved, one still open.</title>
+            <g fill="none" stroke="currentColor" stroke-width="2">
+            <path opacity=".65" d="M12 36H31Q40 36 40 27V24Q40 14 50 14H118Q128 14 128 24V27Q128 36 137 36H150M30 36Q40 36 40 46V48Q40 58 50 58H120Q128 58 128 50V46Q128 36 138 36" stroke-dasharray="4 3"/>
+            <g fill="#191f30">
+            <circle cx="12" cy="36" r="7"/>
+            <circle cx="80" cy="14" r="11"/>
+            <circle cx="80" cy="58" r="11"/>
+            <circle cx="150" cy="36" r="7"/></g>
+            <path d="m75 14 3 3 6-6M80 53v6m0 3v1" stroke-linecap="round" stroke-linejoin="round"/></g>
+          </svg>
+        </div>
         <p>I built a simulator that ranks service failures by passenger impact and tracks repairs. Retrying a request won’t create a duplicate incident.</p>
         <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span></div>
         <details>
@@ -180,10 +197,67 @@
     </div>
   </section>
 
+  <section id="skills">
+    <div class="sec-head">
+      <h2>What I work with</h2>
+    </div>
+    <div class="skills-list">
+      <div class="skill-block">
+        <h3>Programming</h3>
+        <div class="skill-list">
+          <span class="pill">Python</span><span class="pill">SQL</span><span class="pill">OOP</span><span class="pill">DSA</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <h3>Data Science</h3>
+        <div class="skill-list">
+          <span class="pill">Pandas</span><span class="pill">NumPy</span><span class="pill">Matplotlib</span><span class="pill">Seaborn</span>
+          <span class="pill">EDA</span><span class="pill">Data Cleaning</span><span class="pill">Data Preprocessing</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <h3>Analytics &amp; Reporting</h3>
+        <div class="skill-list">
+          <span class="pill">Power BI</span><span class="pill">Tableau</span><span class="pill">Excel</span>
+          <span class="pill">Dashboard Development</span><span class="pill">KPI Analysis</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <h3>Statistics &amp; Databases</h3>
+        <div class="skill-list">
+          <span class="pill">Descriptive Statistics</span><span class="pill">Correlation Analysis</span>
+          <span class="pill">MySQL</span><span class="pill">SQLite</span><span class="pill">DBMS</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <h3>Tools</h3>
+        <div class="skill-list">
+          <span class="pill">Jupyter</span><span class="pill">Google Colab</span><span class="pill">VS Code</span>
+          <span class="pill">Git</span><span class="pill">GitHub</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="sec-head">
+      <h2>Experience</h2>
+    </div>
+    <div class="timeline-item">
+      <div class="when">Dec 2025 – Mar 2026</div>
+      <h3>Data Analytics Intern, UpToSkills</h3>
+      <ul>
+        <li>Collected and organized structured data in Excel from colleges, hackathons, and technical events.</li>
+        <li>Cleaned and prepared datasets for analysis, reporting, and dashboard development.</li>
+        <li>Built interactive Power BI dashboards to present key metrics and insights.</li>
+        <li>Prepared and delivered a final presentation summarizing findings.</li>
+      </ul>
+    </div>
+  </section>
+
   <section id="certifications">
     <div class="sec-head">
       <h2>Certifications</h2>
-      <p>Structured learning alongside coursework, across cloud, databases, and Python fundamentals.</p>
     </div>
     <div class="cert-list">
       <div class="cert"><b>Microsoft Azure AZ-104</b>Azure Administrator learning path &amp; hands-on labs</div>
@@ -217,7 +291,7 @@
   </section>
 
   <footer id="contact">
-    <h2 style="font-size:22px; margin-bottom:6px;">Let's talk data.</h2>
+    <h2>Let's talk data.</h2>
     <p>Open to entry-level Data Science and Analytics roles.</p>
     <div class="foot-links">
       <a href="mailto:harshiniumabotcha@gmail.com">harshiniumabotcha@gmail.com</a>
@@ -225,10 +299,8 @@
       <a href="https://linkedin.com/in/sriharshini-botcha-9a949b293" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://github.com/Harshini1615" target="_blank" rel="noopener">GitHub</a>
     </div>
+    <a class="more back" href="#about">Back to top <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg></a>
   </footer>
-
 </main>
-
-<script src="js/script.js"></script>
 </body>
 </html>
