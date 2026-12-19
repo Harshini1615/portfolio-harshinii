@@ -10,13 +10,20 @@ A dark, glassmorphic personal portfolio built for hackathon applications, showca
 └── js/script.js    # Active nav highlighting + scroll-reveal animation
 ```
 
-## Running locally
-Just open `index.html` in a browser — no build step needed.
+## Relay demo
 
-For GitHub Pages:
-1. Push this repo to GitHub.
-2. In repo Settings → Pages, set the source branch to `main` and folder to `/ (root)`.
-3. Your site will be live at `https://<username>.github.io/<repo-name>/`.
+[Open the live incident desk](https://portfolio-harshinii.vercel.app/relay/) · [Relay source and tests](https://github.com/Harshini1615/relay-incident-desk)
+
+The homepage and other projects keep their original links. The Relay client is served at `/relay/`, with its Express API at `/api/relay`. Each visitor has a temporary practice session. Use fictional details.
+
+## Running locally
+
+Open `index.html` to view the portfolio. To work on the simulator locally, use the linked Relay repository and follow its setup instructions.
+
+## Deployment
+
+Vercel runs `node scripts/build.mjs` on Linux. The script copies the portfolio assets and builds a pinned, tested commit of Relay. To deploy a new Relay version, update `revision` in that file after its tests pass. Only `site/` is published as static content. The MongoDB binary and Express bundle stay in the function runtime.
 
 ## Credits
-Fonts: Space Grotesk & Inter via Google Fonts.
+
+Fonts from Google Fonts include Space Grotesk, Inter and Caveat.
