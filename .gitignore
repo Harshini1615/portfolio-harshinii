@@ -1,0 +1,6 @@
+/site/
+/runtime/
+/.vercel/
+/node_modules/
+.env
+.env.*
