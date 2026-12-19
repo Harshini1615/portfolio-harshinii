@@ -15,6 +15,7 @@
 <header class="top">
   <div class="navrow">
     <div class="brand">Harshini<span class="dot">.</span>botcha</div>
+    <a class="mobile-work" href="#projects">Projects ↓</a>
     <nav>
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
@@ -34,7 +35,7 @@
     <p class="lede">Sri Harshini Botcha — B.Tech Data Science student at GITAM University, building analysis pipelines and Power BI dashboards from messy real-world data.</p>
     <div class="stat-row">
       <div class="stat"><b>7.94</b><span>CGPA / 10</span></div>
-      <div class="stat"><b>2</b><span>EDA &amp; dashboard projects</span></div>
+      <a class="stat work-shortcut" href="#projects"><b>4</b><span>Featured projects <span aria-hidden="true">↓</span></span></a>
       <div class="stat"><b>4 mo</b><span>Data Analytics internship</span></div>
       <div class="stat"><b>7</b><span>certifications completed</span></div>
     </div>
@@ -106,21 +107,76 @@
   <section id="projects">
     <div class="sec-head">
       <h2>Projects</h2>
-      <p>Two projects that show the same instinct — find the pattern, then make it visible.</p>
+      <p>Three interactive dashboards and an incident recovery simulator.</p>
     </div>
     <div class="grid-2">
-      <div class="card">
-        <h3>Netflix Data Analysis</h3>
-        <p>Exploratory data analysis on Netflix titles to surface patterns across genres, ratings, release years, and content types.</p>
-        <p>Cleaned and analyzed the dataset, then built visualizations to communicate the trends found.</p>
-        <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span></div>
-      </div>
-      <div class="card">
-        <h3>Real-Time Social Media Analytics Dashboard</h3>
-        <p>Interactive Streamlit dashboard for exploring social media data — filtering, aggregation, and visualization built in.</p>
-        <p>Designed to help users find engagement trends and patterns on their own, not just read a static report.</p>
-        <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Streamlit</span></div>
-      </div>
+      <article class="card">
+        <h3><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M3 18l5-6 4 3 8-10M14 5h6v6"/></svg>Rideline</h3>
+        <p class="project-type">Bus demand forecasting</p>
+        <p>I used APSRTC schedules and simulated passenger counts to forecast demand 14 days ahead on eight routes, including Vizag to Parvathipuram.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Time series</span></div>
+        <details>
+          <summary>Compare forecast errors</summary>
+          <p>Weighted absolute percentage error on 2,912 simulated test cases. Lower is better.</p>
+          <div class="comparison"><span>Rideline</span><b>8.52%</b><i style="--bar:71%" aria-hidden="true"></i></div>
+          <div class="comparison"><span>Same weekday, prior 4 weeks</span><b>10.11%</b><i style="--bar:84.25%" aria-hidden="true"></i></div>
+          <div class="comparison"><span>14-day lag</span><b>11.77%</b><i style="--bar:98.08%" aria-hidden="true"></i></div>
+        </details>
+        <div class="project-links">
+          <a href="https://harshini1615.github.io/rideline-bus-demand-forecasting/" target="_blank" rel="noopener" aria-label="Live demo for Rideline">Live demo <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Harshini1615/rideline-bus-demand-forecasting" target="_blank" rel="noopener" aria-label="GitHub for Rideline">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <h3><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M3 4h18v16H3zM7 4v16M17 4v16M3 9h4M17 9h4M3 15h4M17 15h4"/></svg>StreamScope</h3>
+        <p class="project-type">Netflix catalogue analysis</p>
+        <p>I analysed 8,807 Netflix titles to see how the mix of movies and TV shows varies by country, with a closer look at India.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Power BI</span></div>
+        <details>
+          <summary>Compare movie shares</summary>
+          <p>Movies made up 962 of the 1,046 titles with an India production credit in the September 2021 snapshot.</p>
+          <div class="comparison"><span>India credits</span><b>92.0%</b><i style="--bar:91.97%" aria-hidden="true"></i></div>
+          <div class="comparison"><span>Full catalogue</span><b>69.6%</b><i style="--bar:69.62%" aria-hidden="true"></i></div>
+        </details>
+        <div class="project-links">
+          <a href="https://harshini1615.github.io/Netflix_Content_Analysis/" target="_blank" rel="noopener" aria-label="Live demo for StreamScope">Live demo <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Harshini1615/Netflix_Content_Analysis" target="_blank" rel="noopener" aria-label="GitHub for StreamScope">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://harshini1615.github.io/Netflix_Content_Analysis/StreamScope-PowerBI.zip" aria-label="Download StreamScope Power BI project, ZIP">Power BI <span aria-hidden="true">↓</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <h3><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg>PulseIQ</h3>
+        <p class="project-type">Social media sentiment</p>
+        <p>I scored 31,962 historical tweets with VADER and checked how repeated posts affected sentiment. A separate live view analyses public Bluesky posts.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">VADER</span><span class="tag">Power BI</span></div>
+        <details>
+          <summary>Check the effect of repeats</summary>
+          <p>Share of tweets scored as negative, before and after removing 2,432 exact repeats.</p>
+          <div class="comparison"><span>All posts</span><b>20.63%</b><i style="--bar:68.77%" aria-hidden="true"></i></div>
+          <div class="comparison"><span>First occurrences</span><b>21.13%</b><i style="--bar:70.43%" aria-hidden="true"></i></div>
+        </details>
+        <div class="project-links">
+          <a href="https://harshini1615.github.io/real-time-social-media-analytics/" target="_blank" rel="noopener" aria-label="Live demo for PulseIQ">Live demo <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Harshini1615/real-time-social-media-analytics" target="_blank" rel="noopener" aria-label="GitHub for PulseIQ">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://harshini1615.github.io/real-time-social-media-analytics/PulseIQ-PowerBI.zip" aria-label="Download PulseIQ Power BI project, ZIP">Power BI <span aria-hidden="true">↓</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <h3><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M12 8v5m0 3v.2M5 20h14q3 0 1.5-3L13.5 4q-1.5-3-3 0l-7 13Q2 20 5 20z"/></svg>Relay</h3>
+        <p class="project-type">Incident recovery simulator</p>
+        <p>I built a simulator that ranks service failures by passenger impact and tracks repairs. Retrying a request won’t create a duplicate incident.</p>
+        <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span></div>
+        <details>
+          <summary>Explore a recovery scenario</summary>
+          <p>Estimated blocked attempts per hour in a practice scenario. Restoring seat inventory leaves only the delivery issue.</p>
+          <div class="comparison"><span>Before repair</span><b>300</b><i style="--bar:100%" aria-hidden="true"></i></div>
+          <div class="comparison"><span>After repair</span><b>80</b><i style="--bar:26.67%" aria-hidden="true"></i></div>
+        </details>
+        <div class="project-links">
+          <a href="https://github.com/Harshini1615/relay-incident-desk/blob/main/docs/incident.jpg" target="_blank" rel="noopener" aria-label="Preview for Relay">Preview <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Harshini1615/relay-incident-desk" target="_blank" rel="noopener" aria-label="GitHub for Relay">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
     </div>
   </section>
 
